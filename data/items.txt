@@ -1,0 +1,16 @@
+# Items que pueden aparecer en los cofres
+# Formato: nombre;tipo;valor
+# Tipos validos: Pocion, Arma, Armadura
+
+Pocion chica;Pocion;15
+Pocion mediana;Pocion;30
+Pocion grande;Pocion;55
+Elixir de vida;Pocion;80
+Daga oxidada;Arma;2
+Espada corta;Arma;4
+Hacha de guerra;Arma;6
+Mandoble runico;Arma;9
+Cota de cuero;Armadura;1
+Escudo de madera;Armadura;2
+Coraza de hierro;Armadura;4
+Armadura de placas;Armadura;6

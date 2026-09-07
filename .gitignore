@@ -1,0 +1,29 @@
+# Ejecutables y objetos
+*.exe
+*.o
+*.obj
+*.out
+mazmorra
+
+# Carpeta de compilacion de CMake
+build/
+cmake-build-*/
+
+# Archivos que genera el juego al jugar
+guardado.txt
+ranking.txt
+
+# ZinjaI
+*.zpr
+*.layout
+zinjai_tmp/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
